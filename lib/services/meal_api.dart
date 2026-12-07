@@ -1,12 +1,12 @@
-
 import 'dart:convert';
+
 import 'package:http/http.dart' as http;
+
 import '../models/category.dart';
 import '../models/meal.dart';
 
 class MealApi {
-  static const String baseUrl =
-      'https://www.themealdb.com/api/json/v1/1';
+  static const String baseUrl = 'https://www.themealdb.com/api/json/v1/1';
 
   Future<List<Category>> getCategories() async {
     final url = Uri.parse('$baseUrl/categories.php');
@@ -16,9 +16,7 @@ class MealApi {
       final data = jsonDecode(response.body);
       final List categories = data['categories'] ?? [];
 
-      return categories
-          .map((item) => Category.fromJson(item))
-          .toList();
+      return categories.map((item) => Category.fromJson(item)).toList();
     } else {
       throw Exception('Failed to load categories');
     }
@@ -72,4 +70,3 @@ class MealApi {
     }
   }
 }
-
