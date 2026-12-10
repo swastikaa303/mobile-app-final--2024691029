@@ -1,4 +1,6 @@
 # Recipe Explorer 🍽️
+Student name:baniya Swastika
+Student ID:2024691029
 
 ## About the Project
 
