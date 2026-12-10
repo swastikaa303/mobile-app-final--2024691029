@@ -39,8 +39,8 @@ Shows the recipes saved by the user.
 
 ![Favorites Screen](screenshots/favourite.png)
 
-## 4. recipe list
-![recipe list](screenshots/list.png)
+## 4. food list
+![food list](screenshots/list.png)
 
 ## 5.  recipe
 ![recipe](screenshots/recipe.png)
