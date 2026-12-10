@@ -20,7 +20,7 @@ I used TheMealDB API to get recipe information and SharedPreferences to save fav
 ## App Screenshots
 
 ### 1. Home Screen
-![Home Screen](screenshots/Home.png)
+![Home ](screenshots/Home.png)
 
 
 ### 2. Search Screen
