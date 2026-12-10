@@ -23,7 +23,7 @@ I used TheMealDB API to get recipe information and SharedPreferences to save fav
 
 Shows the available food categories.
 
-![Home Screen](screenshots/home.png)
+![Home Screen](screenshots/Home.png)
 
 
 ### 2. Search Screen
@@ -39,6 +39,11 @@ Shows the recipes saved by the user.
 
 ![Favorites Screen](screenshots/favourite.png)
 
+## 4. recipe list
+![recipe list](screenshots/list.png)
+
+## 5.  recipe
+![recipe](screenshots/recipe.png)
 
 
 ## Technologies Used
